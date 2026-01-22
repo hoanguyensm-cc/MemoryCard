@@ -2,6 +2,8 @@
 
 A classic memory matching card game built with React 19 and Vite.
 
+![Main page](screenshots/main-screen.png)
+
 ## How to Play
 
 1. Click on any card to flip it and reveal the emoji
